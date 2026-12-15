@@ -33,11 +33,12 @@ Consolidar fundamentos de consulta, manipulação e extração de insights em ba
 
 ```text
 ├── .gitignore                  # Ignora arquivos .csv e bancos locais pesados
+├── exercicios                  # exercícios para prática do conteúdo
 ├── 01_select.sql               # Utilização do SELECT
 ├── 02_tables_comentario.sql    # Utilização de .tables e comentários
 ├── 03_from.sql                 # Utilização do FROM
 ├── 04_where.sql                # Utilização do WHERE
 ├── 04.1_where_in.sql           # Utilização do IN  junto do WHERE
 ├── 04.2_where.sql              # Utilização do LIKE junto do WHERE
-├── exercicios                  # exercícios para prática do conteúdo
+├── 05.select_col.sql           # Criar e modificar novas colunas
 └──

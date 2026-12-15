@@ -1,2 +1,31 @@
-# SQL_TeoMeWhy
-Estudos de SQL seguindo as vídeoaulas do Teo Me Why disponibilizadas no Youtube
+# 📊 Estudos de SQL — Téo Me Why
+
+Repositório dedicado aos meus estudos práticos de **SQL**, acompanhando as vídeoaulas disponibilizadas no canal do Teo [Téo Me Why](https://www.youtube.com/playlist?list=PLvlkVRRKOYFRo651oD0JptVqfQGDvMi3j).
+
+## 🎯 Objetivo
+Consolidar fundamentos de consulta, manipulação e extração de insights em bancos de dados relacionais, aplicando boas práticas de organização de código e versionamento com Git.
+
+## 🛠️ Ferramentas Utilizadas
+* **Linguagem:** SQL
+* **SGBD / Engine:** SQLite
+* **Editor / Cliente SQL:** VS Code
+* **Versionamento:** Git & GitHub
+
+## Repositório
+[Clique aqui](https://www.kaggle.com/datasets/teocalvo/teomewhy-loyalty-system)
+
+## 📈 Conteúdos Estudados
+[ ] Fundamentos: SELECT, FROM, WHERE, operadores lógicos e filtros (IN, LIKE, BETWEEN)
+[ ] Ordenação e Limite: ORDER BY, LIMIT, DISTINCT
+[ ] Agregações: COUNT, SUM, AVG, MIN, MAX, GROUP BY e HAVING
+[ ] Relacionamentos: INNER JOIN, LEFT JOIN, RIGHT JOIN e cruzamento de tabelas
+[ ] Subqueries e CTEs: Consultas aninhadas e cláusula WITH
+[ ] Window Functions: ROW_NUMBER(), RANK(), LAG(), LEAD(), OVER (PARTITION BY ...)
+[ ] Manipulação de Dados e Datas: CASE WHEN, COALESCE, funções de string e datas
+
+## 📂 Estrutura do Repositório
+
+```text
+├── .gitignore       # Ignora arquivos .csv e bancos locais pesados
+├── 01_select.sql    # Utilização do SELECT
+└── 

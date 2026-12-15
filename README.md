@@ -15,17 +15,29 @@ Consolidar fundamentos de consulta, manipulação e extração de insights em ba
 [Clique aqui](https://www.kaggle.com/datasets/teocalvo/teomewhy-loyalty-system)
 
 ## 📈 Conteúdos Estudados
-[ ] Fundamentos: SELECT, FROM, WHERE, operadores lógicos e filtros (IN, LIKE, BETWEEN)
+[X] Fundamentos: SELECT, FROM, WHERE, operadores lógicos e filtros (IN, LIKE, BETWEEN)
+
 [ ] Ordenação e Limite: ORDER BY, LIMIT, DISTINCT
+
 [ ] Agregações: COUNT, SUM, AVG, MIN, MAX, GROUP BY e HAVING
+
 [ ] Relacionamentos: INNER JOIN, LEFT JOIN, RIGHT JOIN e cruzamento de tabelas
+
 [ ] Subqueries e CTEs: Consultas aninhadas e cláusula WITH
+
 [ ] Window Functions: ROW_NUMBER(), RANK(), LAG(), LEAD(), OVER (PARTITION BY ...)
+
 [ ] Manipulação de Dados e Datas: CASE WHEN, COALESCE, funções de string e datas
 
 ## 📂 Estrutura do Repositório
 
 ```text
-├── .gitignore       # Ignora arquivos .csv e bancos locais pesados
-├── 01_select.sql    # Utilização do SELECT
-└── 
+├── .gitignore                  # Ignora arquivos .csv e bancos locais pesados
+├── 01_select.sql               # Utilização do SELECT
+├── 02_tables_comentario.sql    # Utilização de .tables e comentários
+├── 03_from.sql                 # Utilização do FROM
+├── 04_where.sql                # Utilização do WHERE
+├── 04.1_where_in.sql           # Utilização do IN  junto do WHERE
+├── 04.2_where.sql              # Utilização do LIKE junto do WHERE
+├── exercicios                  # exercícios para prática do conteúdo
+└──

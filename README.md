@@ -17,7 +17,7 @@ Consolidar fundamentos de consulta, manipulação e extração de insights em ba
 ## 📈 Conteúdos Estudados
 [X] Fundamentos: SELECT, FROM, WHERE, operadores lógicos e filtros (IN, LIKE, BETWEEN)
 
-[ ] Ordenação e Limite: ORDER BY, LIMIT, DISTINCT
+[X] Ordenação e Limite: ORDER BY, LIMIT, DISTINCT
 
 [ ] Agregações: COUNT, SUM, AVG, MIN, MAX, GROUP BY e HAVING
 
@@ -41,4 +41,10 @@ Consolidar fundamentos de consulta, manipulação e extração de insights em ba
 ├── 04.1_where_in.sql           # Utilização do IN  junto do WHERE
 ├── 04.2_where.sql              # Utilização do LIKE junto do WHERE
 ├── 05.select_col.sql           # Criar e modificar novas colunas
+├── 06.order_by.sql             # Ordenar os dados 
+├── 07.case_when.sql            # Utilização de CASE WHEN
+├── 08.count_distinct.sql       # Obter valores únicos com DISTINCT
+├── 09.stats.sql                # Medidas de agregação - SUM, MIN, AVG, MAX
+├── 10.group_by.sql             # Agrupando dados com GROUP BY
+├── 11.having.sql               # aplicação de filtro com HAVING do GROUP BY
 └──
